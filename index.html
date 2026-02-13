@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Capturing Emotions, Not Just Photos</h2>
+        <p>Wedding | Portrait | Events | Nature</p>
+    </div>
+</section>
+
+<section class="profile-section">
+    <div class="profile-card">
+
+        <img src="{{ url_for('static', filename='images/abhi.png') }}" class="profile-img">
+
+        <h3>Abhi</h3>
+        <p class="profile-title">Professional Photographer</p>
+
+        <p class="profile-desc">
+            I capture real emotions, timeless memories, and beautiful moments.
+            Specialized in weddings, portraits, cinematic storytelling and events.
+        </p>
+
+        <a href="https://www.instagram.com/dir_abhii/" target="_blank" class="insta-btn">
+            <i class="fa-brands fa-instagram"></i> Follow on Instagram
+        </a>
+
+    </div>
+</section>
+
+{% endblock %}

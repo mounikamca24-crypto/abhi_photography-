@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="page-title">Gallery</h2>
+
+{% for category in photos %}
+<div class="category">
+    <h3>{{ category.capitalize() }}</h3>
+
+    <form action="/upload/{{ category }}" method="POST" enctype="multipart/form-data">
+        <input type="file" name="photo" required>
+        <button type="submit">Upload</button>
+    </form>
+
+    <div class="gallery">
+        {% for photo in photos[category] %}
+            <img src="{{ url_for('uploaded_file', filename=photo) }}">
+        {% endfor %}
+    </div>
+</div>
+{% endfor %}
+
+{% endblock %}

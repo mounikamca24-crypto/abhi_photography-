@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0b0b0b;
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: rgba(0,0,0,0.9);
+    position: sticky;
+    top: 0;
+}
+
+header h1 {
+    color: gold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: gold;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://images.unsplash.com/photo-1492724441997-5dc865305da7");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text h2 {
+    font-size: 55px;
+    color: gold;
+}
+
+.hero-text p {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+/* PROFILE */
+.profile-section {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.profile-card {
+    background: #111;
+    padding: 50px;
+    max-width: 450px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(255,215,0,0.15);
+}
+
+.profile-img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 5px solid gold;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 0 30px rgba(255,215,0,0.4);
+}
+
+.profile-card h3 {
+    font-size: 28px;
+    color: gold;
+}
+
+.profile-title {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.profile-desc {
+    margin-bottom: 25px;
+    color: #ddd;
+}
+
+/* INSTAGRAM BUTTON */
+.insta-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.insta-btn:hover {
+    opacity: 0.8;
+}
+
+/* GALLERY */
+.page-title {
+    text-align: center;
+    margin: 50px 0;
+    color: gold;
+}
+
+.category {
+    margin: 60px 100px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 15px 40px rgba(255,215,0,0.3);
+}
+
+/* CONTACT */
+.contact-box {
+    text-align: center;
+    padding: 60px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: black;
+    margin-top: 60px;
+}
